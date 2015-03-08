@@ -10,6 +10,7 @@ Supported adapters and protocols:
  * [Olimex ARM-USB-OCD-H](https://www.olimex.com/Products/ARM/JTAG/ARM-USB-OCD-H/) JTAG adapter
  * [Olimex MIPS-USB-OCD-H](https://www.olimex.com/Products/ARM/JTAG/ARM-USB-OCD-H/) JTAG adapter
  * [Bus Blaster v2](http://dangerousprototypes.com/docs/Bus_Blaster_v2_design_overview) JTAG adapter from Dangerous Prototypes
+ * [Bus Blaster v3c for MIPS](http://www.seeedstudio.com/depot/Bus-Blaster-V3c-for-MIPS-Kit-p-2258.html)
  * [Flyswatter](http://www.tincantools.com/product.php?productid=16134) JTAG adapter from TinCanTools
  * [Arduino-compatible bootloader](https://github.com/majenkotech/PIC32-avrdude-bootloader) (stk500v2 protocol)
  * [mikroE MINI-32 bootloader](http://www.mikroe.com/mini/pic32/) (UHB protocol).
