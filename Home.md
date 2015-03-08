@@ -88,8 +88,9 @@ PIC32-based boards usually use 14-pin JTAG connector:
 ![EJTAG](https://raw.githubusercontent.com/wiki/sergev/pic32prog/images/mips-14pin.jpg)
 
 The cable:
+
 JTAG-Tiny | PIC32 board | Signal
-----------|-------------|-------
+----------|-------------|---------------------
    3      |  1          | /TRST -- yellow/blue
    4      |  2          | GND -- black
    5      |  3          |  TDI -- yellow
