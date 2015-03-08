@@ -81,11 +81,11 @@ for example:
 
 [Olimex ARM-USB-Tiny](https://www.olimex.com/Products/ARM/JTAG/ARM-USB-TINY-H/) JTAG adapter is equipped with 20-pin connector:
 
-![https://www.olimex.com/Products/ARM/_resources/arm-jtag-layout.gif]
+![JTAG](https://www.olimex.com/Products/ARM/_resources/arm-jtag-layout.gif
 
 PIC32-based boards usually use 14-pin JTAG connector:
 
-![http://pic32prog.googlecode.com/svn/wiki/images/mips-14pin.jpg]
+![EJTAG](http://pic32prog.googlecode.com/svn/wiki/images/mips-14pin.jpg)
 
 The cable:
 JTAG-Tiny | PIC32 board | Signal
