@@ -2,7 +2,7 @@
 
 Sources of mikroE USB HID Bootloader protocol implementation.
 See file Examples/Other/USB HID Bootloader/Driver/UHB_Driver.c
-in the microC Pro package [http://www.mikroe.com/mikroc/pic32/].
+in the [microC Pro package](http://www.mikroe.com/mikroc/pic32/).
 
 ```
 /******************************************************************************
