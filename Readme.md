@@ -3,7 +3,7 @@ Pic32prog is a utility for loading data into a flash memory of
 Supported adapters and protocols:
  * [Microchip PICkit2](http://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120)
  * [Microchip PICkit3](http://www.microchip.com/Developmenttools/ProductDetails.aspx?PartNO=PG164130) with scripting firmware (use [Scripting Tool](http://ww1.microchip.com/downloads/en/DeviceDoc/PICkit3_scripting_v03.00beta.zip ) to upgrade)
- * [AN1388 HID bootloader](http://www.microchip.com/stellent/idcplg?IdcService=SS_GET_PAGE&nodeId=1824&appnote=en554836)
+ * [AN1388 HID bootloader](http://www.microchip.com/wwwAppNotes/AppNotes.aspx?appnote=en554836)
  * [Legacy FS_USB HID bootloader](http://www.microchip.com/stellent/idcplg?IdcService=SS_GET_PAGE&nodeId=2896)
  * [Olimex ARM-USB-Tiny](http://www.olimex.com/dev/arm-usb-tiny.html) JTAG adapter
  * [Olimex ARM-USB-Tiny-H](http://www.olimex.com/dev/arm-usb-tiny-h.html) JTAG adapter
