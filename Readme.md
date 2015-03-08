@@ -1,7 +1,7 @@
 Pic32prog is a utility for loading data into a flash memory of
-[Microchip PIC32 microcontrollers](http://www.microchip.com/en_US/family/32bit/ ).
+[Microchip PIC32 microcontrollers](http://www.microchip.com/pagehandler/en-us/family/32bit/).
 Supported adapters and protocols:
- * [Microchip PICkit2](http://www.microchip.com/stellent/idcplg?IdcService=SS_GET_PAGE&nodeId=1406&dDocName=en023805)
+ * [Microchip PICkit2](http://www.microchip.com/DevelopmentTools/ProductDetails.aspx?PartNO=pg164120)
  * [Microchip PICkit3](http://www.microchip.com/stellent/idcplg?IdcService=SS_GET_PAGE&nodeId=1406&dDocName=en538340) with scripting firmware (use [Scripting Tool](http://ww1.microchip.com/downloads/en/DeviceDoc/PICkit3_scripting_v03.00beta.zip ) to upgrade)
  * [AN1388 HID bootloader](http://www.microchip.com/stellent/idcplg?IdcService=SS_GET_PAGE&nodeId=1824&appnote=en554836)
  * [Legacy FS_USB HID bootloader](http://www.microchip.com/stellent/idcplg?IdcService=SS_GET_PAGE&nodeId=2896)
@@ -81,11 +81,11 @@ for example:
 
 [Olimex ARM-USB-Tiny](https://www.olimex.com/Products/ARM/JTAG/ARM-USB-TINY-H/) JTAG adapter is equipped with 20-pin connector:
 
-[https://www.olimex.com/Products/ARM/_resources/arm-jtag-layout.gif]
+![https://www.olimex.com/Products/ARM/_resources/arm-jtag-layout.gif]
 
 PIC32-based boards usually use 14-pin JTAG connector:
 
-[http://pic32prog.googlecode.com/svn/wiki/images/mips-14pin.jpg]
+![http://pic32prog.googlecode.com/svn/wiki/images/mips-14pin.jpg]
 
 The cable:
 JTAG-Tiny | PIC32 board | Signal
