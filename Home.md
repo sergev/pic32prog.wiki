@@ -85,7 +85,7 @@ for example:
 
 PIC32-based boards usually use 14-pin JTAG connector:
 
-![EJTAG](http://pic32prog.googlecode.com/svn/wiki/images/mips-14pin.jpg)
+![EJTAG](https://raw.githubusercontent.com/wiki/sergev/pic32prog/images/mips-14pin.jpg)
 
 The cable:
 JTAG-Tiny | PIC32 board | Signal
